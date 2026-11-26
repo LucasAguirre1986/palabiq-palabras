@@ -19,7 +19,7 @@ Archivo derivado, publicado para cumplir la licencia de la fuente.
 2. Se descartaron los nombres propios y las siglas (entradas que empiezan con mayúscula).
 3. Se normalizó a mayúsculas, sin tildes ni diéresis (la Ñ se conserva).
 4. Solo quedan palabras de 3 a 12 letras formadas únicamente por letras.
-5. Se excluyeron palabras obscenas, insultos, términos discriminatorios y de doble sentido (238 reglas, con sus familias de palabras).
+5. Se excluyeron palabras obscenas, insultos, términos discriminatorios y de doble sentido (236 reglas, con sus familias de palabras).
 6. Se ordenó alfabéticamente y se generó además el formato compacto.
 
 | Paso | Cantidad |
@@ -29,5 +29,5 @@ Archivo derivado, publicado para cumplir la licencia de la fuente.
 | Formas expandidas | 694318 |
 | Descartadas por caracteres | 1 |
 | Descartadas por largo | 119218 |
-| Excluidas (contenido inadecuado) | 2087 |
-| **Palabras finales (únicas)** | **476997** |
+| Excluidas (contenido inadecuado) | 2082 |
+| **Palabras finales (únicas)** | **477001** |
