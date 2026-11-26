@@ -1,0 +1,32 @@
+# Lista de palabras: es
+
+Archivo derivado, publicado para cumplir la licencia de la fuente.
+
+- **Fuente:** RLA-ES · Diccionario para corrección ortográfica en español (es_AR), de Santiago Bosio y colaboradores
+- **Versión:** 2.9 (2025-01-02)
+- **Sitio:** https://github.com/sbosio/rla-es
+- **Licencia:** Mozilla Public License 1.1 (una de las tres licencias que ofrece RLA-ES: GPLv3+, LGPLv3+ o MPL 1.1+). El texto completo está en [`../LICENSE-es.txt`](../LICENSE-es.txt).
+
+## Archivos
+
+- `palabras.txt`: la lista en texto plano, una palabra por línea (forma preferida para leerla o modificarla).
+- `palabras.pbq`: la misma lista en formato compacto (letras de 1 byte, palabras ordenadas en bloques que guardan solo la diferencia con la anterior).
+
+## Cambios respecto del original
+
+1. Se expandieron las reglas de afijos de Hunspell para obtener todas las formas (plurales, femeninos, conjugaciones).
+2. Se descartaron los nombres propios y las siglas (entradas que empiezan con mayúscula).
+3. Se normalizó a mayúsculas, sin tildes ni diéresis (la Ñ se conserva).
+4. Solo quedan palabras de 3 a 12 letras formadas únicamente por letras.
+5. Se excluyeron palabras obscenas, insultos, términos discriminatorios y de doble sentido (238 reglas, con sus familias de palabras).
+6. Se ordenó alfabéticamente y se generó además el formato compacto.
+
+| Paso | Cantidad |
+|---|---|
+| Entradas del diccionario | 57437 |
+| Nombres propios y siglas descartados | 1172 |
+| Formas expandidas | 694318 |
+| Descartadas por caracteres | 1 |
+| Descartadas por largo | 119218 |
+| Excluidas (contenido inadecuado) | 2087 |
+| **Palabras finales (únicas)** | **476997** |
