@@ -11,6 +11,7 @@ Archivo derivado, publicado para cumplir la licencia de la fuente.
 
 - `palabras.txt`: la lista en texto plano, una palabra por línea (forma preferida para leerla o modificarla).
 - `palabras.pbq`: la misma lista en formato compacto (letras de 1 byte, palabras ordenadas en bloques que guardan solo la diferencia con la anterior).
+- `bloqueadas.txt` / `bloqueadas.pbq`: formas EXCLUIDAS por contenido inadecuado. El juego las usa solo para avisar que esa palabra está prohibida (para evitar la agresión verbal); nunca las acepta ni las muestra.
 
 ## Cambios respecto del original
 

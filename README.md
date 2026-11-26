@@ -8,6 +8,8 @@ Este repositorio existe para cumplir las licencias de los diccionarios libres de
 |---|---|---|---|
 | Español | [`es/palabras.txt`](es/palabras.txt) | [RLA-ES](https://github.com/sbosio/rla-es) (es_AR) · [detalle y cambios](es/FUENTE.md) | [MPL 1.1](LICENSE-es.txt) |
 
+`bloqueadas.txt` y `bloqueadas.pbq`: palabras excluidas por contenido inadecuado. El juego las usa solo para avisar que están prohibidas.
+
 Formato: una palabra por línea, en mayúsculas, sin tildes (la Ñ se conserva), ordenadas alfabéticamente.
 
 Agradecemos a los autores y colaboradores de cada diccionario.
