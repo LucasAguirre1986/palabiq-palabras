@@ -20,7 +20,7 @@ Archivo derivado, publicado para cumplir la licencia de la fuente.
 3. Se normalizó a mayúsculas, sin tildes ni diéresis (la Ñ se conserva).
 4. Solo quedan palabras de 3 a 12 letras formadas únicamente por letras.
 5. Se excluyeron palabras obscenas, insultos, términos discriminatorios y de doble sentido (237 reglas, con sus familias de palabras).
-6. Se quitaron a mano algunas palabras que casi nadie conoce y confunden al jugador (3 formas).
+6. Se quitaron a mano algunas palabras que casi nadie conoce y confunden al jugador (7 formas).
 7. Se ordenó alfabéticamente y se generó además el formato compacto.
 
 | Paso | Cantidad |
@@ -31,5 +31,5 @@ Archivo derivado, publicado para cumplir la licencia de la fuente.
 | Descartadas por caracteres | 1 |
 | Descartadas por largo | 119218 |
 | Excluidas (contenido inadecuado) | 2084 |
-| Quitadas a mano | 3 |
-| **Palabras finales (únicas)** | **476996** |
+| Quitadas a mano | 7 |
+| **Palabras finales (únicas)** | **476992** |
